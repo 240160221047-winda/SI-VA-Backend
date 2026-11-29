@@ -1,7 +1,7 @@
 # Tugas 1 — Analisis dan Desain API
 
-**Nama:** Alya Ayu  
-**NPM:** 240160221003
+- **Nama:** Alya Ayu Meysha
+- **NIM:** 240160221003
 
 ---
 
@@ -15,7 +15,7 @@ Sistem Informasi Perpustakaan merupakan sistem yang digunakan untuk membantu pet
 
 Diagram arsitektur menggambarkan proses komunikasi antara client, backend API, dan database pada Sistem Informasi Perpustakaan.
 
-![Diagram Arsitektur API](diagram.iopng)
+![Diagram Arsitektur API](diagram.io.png)
 
 ### Alur Komunikasi
 
@@ -38,7 +38,7 @@ Diagram arsitektur menggambarkan proses komunikasi antara client, backend API, d
 
 ### File Diagram
 
-- [Lihat file sumber diagram (diagram.iopng)](SistemInformasiPerpustakaan.diagram.iopng)
+- [Lihat file sumber diagram (diagram.io.png)](diagram.io.png)
 ---
 
 ## 3. Resource dan Endpoint
@@ -208,7 +208,7 @@ Contoh response:
 
 ---
 
-### Skenario 2 — Menambahkan Buku
+### Skenario 2 — Menambahkan Anggota
 
 **Request:**
 

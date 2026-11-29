@@ -5,9 +5,9 @@
 **Anggota Kelompok 2:**
 
 1. Muhammad Zaky
-2. Sandika Yusuf
-4. Alya Ayu Meysha
-5. Imam Abdillah
+2. Alya Ayu Meysha
+3. Sandika Yusuf Permana
+4. Imam Abdillah Aulia
 
 ## Studi Kasus
 

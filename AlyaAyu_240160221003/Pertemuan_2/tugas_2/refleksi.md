@@ -1,7 +1,7 @@
 # Refleksi Pertemuan 2
 
-**Nama:** Alya Ayu Meysha  
-**NPM:** 240160221003
+- **Nama:** Alya Ayu Meysha
+- **NIM:** 240160221003
 
 ## 1. Tiga Fitur JavaScript Modern yang Mengubah Cara Menulis Kode
 

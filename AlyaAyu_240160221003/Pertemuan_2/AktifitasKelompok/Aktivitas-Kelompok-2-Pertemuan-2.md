@@ -1,9 +1,9 @@
 # Aktivitas Kelompok Pertemuan 2
 
-## Anggota Kelompok 3
+## Anggota Kelompok 2
 
 1. Muhammad Zaky
-2. Alya Ayu Meisha
+2. Alya Ayu Meysha
 3. Sandika Yusuf Permana
 4. Imam Abdillah Aulia
 

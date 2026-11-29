@@ -1,7 +1,7 @@
 # Refleksi Tugas 3
 
-**Nama:** Alya Ayu Meysha
-**NPM:** 240160221003
+- **Nama:** Alya Ayu Meysha
+- **NIM:** 240160221003
 
 ## 1. Hal yang Dipelajari
 

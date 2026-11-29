@@ -3,7 +3,7 @@ import { bukuController } from "../controller/buku.controller.ts";
 
 const router = Router();
 
-// GET /buku — Mengambil seluruh data buku (dengan filter status & kegiatan)
+// GET /buku — Mengambil seluruh data buku
 router.get("/", bukuController.getAll);
 
 // GET /buku/:id — Mengambil detail buku berdasarkan ID
